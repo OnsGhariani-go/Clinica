@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">كلينيكا</string>
+    <string name="app_subtitle">إدارة العيادة الطبية</string>
+
+    <!-- Titres des écrans -->
+    <string name="title_today">مواعيد اليوم</string>
+    <string name="title_clients">المرضى</string>
+    <string name="title_client_detail">ملف المريض</string>
+    <string name="title_client_form">استمارة المريض</string>
+    <string name="title_rdv_form">الموعد</string>
+    <string name="title_settings">الإعدادات</string>
+
+    <!-- Champs Patient -->
+    <string name="hint_nom">الاسم *</string>
+    <string name="hint_prenom">اللقب</string>
+    <string name="hint_date_naissance">تاريخ الميلاد (مثال: 1990-05-14)</string>
+    <string name="hint_sexe">الجنس (رجل / امرأة)</string>
+    <string name="sexe_homme">رجل</string>
+    <string name="sexe_femme">امرأة</string>
+    <string name="hint_groupe_sanguin">فصيلة الدم (مثال: +O)</string>
+    <string name="hint_phone">الهاتف</string>
+    <string name="hint_email">البريد الإلكتروني</string>
+    <string name="hint_antecedents">السوابق الطبية والعلاجات</string>
+    <string name="hint_search_client">البحث عن مريض بالاسم...</string>
+
+    <!-- Champs Rendez-vous -->
+    <string name="hint_rdv_titre">سبب الاستشارة *</string>
+    <string name="hint_rdv_duree">المدة (بالدقائق) *</string>
+    <string name="hint_rdv_notes">ملاحظات طبية</string>
+    <string name="label_date">التاريخ</string>
+    <string name="label_heure">الوقت</string>
+    <string name="label_statut">الحالة</string>
+    <string name="statut_prevu">مقرر</string>
+    <string name="statut_effectue">تم الإنجاز</string>
+    <string name="statut_annule">ملغى</string>
+
+    <!-- Boutons et actions -->
+    <string name="btn_save">حفظ</string>
+    <string name="btn_delete">حذف</string>
+    <string name="btn_call">اتصال</string>
+    <string name="btn_calendar">التقويم</string>
+    <string name="btn_choose_date">اختيار التاريخ</string>
+    <string name="btn_choose_birth_date">اختيار التاريخ</string>
+    <string name="btn_choose_time">اختيار الوقت</string>
+    <string name="btn_add_rdv">موعد جديد</string>
+
+    <!-- Statistiques -->
+    <string name="stat_count">%1$d مواعيد</string>
+    <string name="stat_duration">المدة : %1$d س %2$02d د</string>
+    <string name="stat_rate">المكتملة : %1$d %%</string>
+    <string name="client_rdv_count">إجمالي المواعيد : %1$d</string>
+
+    <!-- États vides et messages -->
+    <string name="empty_clients">لا يوجد أي مريض مسجل</string>
+    <string name="empty_rdv">لا توجد مواعيد اليوم</string>
+    <string name="empty_client_rdv">لا توجد مواعيد لهذا المريض</string>
+    <string name="error_name_required">الاسم إجباري</string>
+    <string name="error_title_required">السبب إجباري</string>
+    <string name="error_date_required">التاريخ إجباري</string>
+    <string name="error_duration">أدخل مدة صالحة</string>
+    <string name="error_duration_range">يجب أن تكون المدة بين 5 و 480 دقيقة</string>
+    <string name="error_no_phone">رقم الهاتف مفقود</string>
+    <string name="error_no_app">لا يوجد تطبيق متاح لهذا الإجراء</string>
+
+    <!-- Dialogues et conflits -->
+    <string name="dialog_delete_title">تأكيد</string>
+    <string name="dialog_delete_msg">هل تريد حذف هذا المريض وجميع مواعيده؟</string>
+    <string name="dialog_yes">نعم</string>
+    <string name="dialog_no">لا</string>
+    <string name="dialog_conflict_title">تم اكتشاف تداخل</string>
+    <string name="dialog_conflict_msg">يتداخل هذا التوقيت مع موعد آخر. هل تريد الحفظ على أي حال؟</string>
+
+    <!-- Réglages -->
+    <string name="setting_dark_mode">الوضع الداكن</string>
+    <string name="setting_sort_name">ترتيب المرضى حسب الاسم (أ-ي)</string>
+    <string name="setting_saved">تم حفظ الإعداد</string>
+    <string name="setting_arabic">اللغة العربية</string>
+</resources>
